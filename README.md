@@ -1,4 +1,5 @@
 # aswanna_app
+<<<<<<< HEAD
 
 A new Flutter project.
 
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+Sri Lankan Farmer-Buyer Network Application
+>>>>>>> aad3341e5d83648200a5c5eef135c9c97771bf7b
