@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "273383555809",
+    "project_id": "aswanna-app",
+    "storage_bucket": "aswanna-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273383555809:android:6742b9d1dc8eb959fa6da0",
+        "android_client_info": {
+          "package_name": "com.example.aswanna_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy6S7W7JOJc-WEKPxp9_oLck_jHT9di8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
